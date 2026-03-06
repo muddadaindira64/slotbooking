@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+<title>Slot Booking</title>
+</head>
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<body>
+
+<h2>Slot Booking</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+<input type="email" id="email" placeholder="Enter Email">
+
+<select id="slot">
+<option>10:00 AM</option>
+<option>11:00 AM</option>
+<option>12:00 PM</option>
+</select>
+
+<button onclick="bookSlot()">Book Slot</button>
+
+<h3>Booked Slots</h3>
+<ul id="bookingList"></ul>
+
+<script src="/static/js/script.js"></script>
+
+</body>
+</html>
